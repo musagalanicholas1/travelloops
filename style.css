@@ -1,0 +1,247 @@
+/* =========================
+   LOGO
+========================= */
+.logo {
+    width: auto;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* =========================
+   HERO CAROUSEL (FIXED VERSION)
+========================= */
+
+#carouselExampleCaptions {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+/* IMPORTANT: force Bootstrap structure to behave */
+#carouselExampleCaptions .carousel-inner,
+#carouselExampleCaptions .carousel-item {
+    height: 100vh;
+    position: relative;
+}
+
+/* Images */
+#carouselExampleCaptions .carousel-item img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* Overlay (fixed layering) */
+#carouselExampleCaptions .carousel-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+/* Caption (Bootstrap override safe) */
+#carouselExampleCaptions .carousel-caption {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    bottom: auto !important;
+
+    z-index: 2;
+    width: 90%;
+    max-width: 750px;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Hero heading */
+#carouselExampleCaptions .carousel-caption h5,
+#carouselExampleCaptions .carousel-caption h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #fff;
+    text-shadow: 0 5px 25px rgba(0,0,0,0.6);
+    margin-bottom: 15px;
+}
+
+/* Hero paragraph */
+#carouselExampleCaptions .carousel-caption p {
+    font-size: 1.2rem;
+    color: #f1f1f1;
+    text-shadow: 0 3px 15px rgba(0,0,0,0.6);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Buttons */
+#carouselExampleCaptions .hero-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* IMPORTANT: keeps indicators inside viewport */
+#carouselExampleCaptions .carousel-indicators {
+    bottom: 18px !important;
+    z-index: 3;
+}
+
+#carouselExampleCaptions .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+#carouselExampleCaptions .carousel-indicators .active {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* Controls above overlay */
+#carouselExampleCaptions .carousel-control-prev,
+#carouselExampleCaptions .carousel-control-next {
+    z-index: 3;
+}
+
+/* =========================
+   OTHER SECTIONS
+========================= */
+
+.fixed-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container-testimonials {
+    background-color: #03835b17;
+}
+
+.box {
+    box-sizing: border-box;
+    padding: 20px;
+    height: 250px;
+}
+
+.quick-links li {
+    padding: 10px;
+}
+
+.footer-destinations li {
+    padding: 5px;
+}
+
+.footer {
+    background-color: #03835b17;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    transition: 0.3s;
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+
+.navbar .nav-link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.navbar .nav-link.active {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff !important;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   MOBILE HERO FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    #carouselExampleCaptions .carousel-caption h5,
+    #carouselExampleCaptions .carousel-caption h1 {
+        font-size: 1.8rem;
+    }
+
+    #carouselExampleCaptions .carousel-caption p {
+        font-size: 0.95rem;
+        padding: 0 10px;
+    }
+
+    #carouselExampleCaptions .carousel-caption {
+        top: 52% !important;
+    }
+
+    #carouselExampleCaptions .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #carouselExampleCaptions .hero-buttons .btn {
+        width: 80%;
+    }
+}
+
+/* =========================
+   SCROLL ANIMATIONS
+========================= */
+
+.animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+    will-change: transform, opacity;
+}
+
+.animate.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animate-left {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: all 0.8s ease;
+}
+
+.animate-left.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.animate-right {
+    opacity: 0;
+    transform: translateX(60px);
+    transition: all 0.8s ease;
+}
+
+.animate-right.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.animate-zoom {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.8s ease;
+}
+
+.animate-zoom.show {
+    opacity: 1;
+    transform: scale(1);
+}

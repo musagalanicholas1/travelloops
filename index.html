@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelloops</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container-fluid p-0">
+
+        <!-- ===================== NAVBAR ===================== -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm py-2" id="navbar">
+            <div class="container-fluid px-3">
+
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+                    <img src="./images/logo.png" class="logo" alt="logo" style="height:45px;">
+                    <span class="fs-4">TravelLoops</span>
+                </a>
+
+                <!-- Toggler -->
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarScroll">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Nav Links -->
+                <div class="collapse navbar-collapse" id="navbarScroll">
+
+                    <!-- Center Menu -->
+                    <ul class="navbar-nav mx-auto text-center gap-lg-3">
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="#about">About</a>
+                        </li>
+
+                        <!-- Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-semibold" href="#destinations" role="button"
+                                data-bs-toggle="dropdown">
+                                Destinations
+                            </a>
+                            <ul class="dropdown-menu shadow-sm border-0">
+                                <li><a class="dropdown-item" href="#destinations">Uganda</a></li>
+                                <li><a class="dropdown-item" href="#destinations">Kenya</a></li>
+                                <li><a class="dropdown-item" href="#destinations">Tanzania</a></li>
+                                <li><a class="dropdown-item" href="#destinations">Rwanda</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#destinations">Others</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link fw-semibold" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Search -->
+                    <form class="d-flex gap-2 mt-3 mt-lg-0" role="search">
+                        <input class="form-control form-control-sm rounded-pill" type="search" placeholder="Search...">
+                        <button class="btn btn-light btn-sm rounded-pill fw-semibold" type="submit">
+                            Go
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- ===================== HERO CAROUSEL ===================== -->
+        <section id="home">
+            <div id="carouselExampleCaptions" class="carousel slide hero-carousel" data-bs-ride="carousel"
+                data-bs-interval="4000">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                        class="active"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <img src="https://images.unsplash.com/photo-1682685797208-c741d58c2eff?q=80&w=1170&auto=format&fit=crop"
+                            class="d-block w-100 hero-img" alt="Adventure">
+                        <div class="hero-overlay"></div>
+                        <div class="carousel-caption hero-content">
+                            <h1>Discover Your Next Adventure</h1>
+                            <p>Explore breathtaking destinations, unforgettable cultures, and journeys that stay with you
+                                forever.</p>
+                            <div class="hero-buttons">
+                                <a href="#destinations" class="btn btn-warning btn-lg">Explore Tours</a>
+                                <a href="#contact" class="btn btn-outline-light btn-lg">Plan Trip</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1920&auto=format&fit=crop"
+                            class="d-block w-100 hero-img" alt="Beach">
+                        <div class="hero-overlay"></div>
+                        <div class="carousel-caption hero-content">
+                            <h1>Escape to Paradise</h1>
+                            <p>Relax on stunning beaches, luxury resorts, and tropical destinations made for peace and
+                                comfort.</p>
+                            <div class="hero-buttons">
+                                <a href="#destinations" class="btn btn-warning btn-lg">View Packages</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?q=80&w=1170&auto=format&fit=crop"
+                            class="d-block w-100 hero-img" alt="Mountains">
+                        <div class="hero-overlay"></div>
+                        <div class="carousel-caption hero-content">
+                            <h1>Adventure Awaits You</h1>
+                            <p>Hike mountains, explore forests, and discover nature like never before.</p>
+                            <div class="hero-buttons">
+                                <a href="#destinations" class="btn btn-warning btn-lg">Start Adventure</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="carousel-item">
+                        <img src="https://images.unsplash.com/photo-1641900833981-d6115e5aa998?q=80&w=1170&auto=format&fit=crop"
+                            class="d-block w-100 hero-img" alt="Luxury Travel">
+                        <div class="hero-overlay"></div>
+                        <div class="carousel-caption hero-content">
+                            <h1>Travel in Comfort & Style</h1>
+                            <p>Premium tours, personalized experiences, and world-class service tailored just for you.</p>
+                            <div class="hero-buttons">
+                                <a href="#contact" class="btn btn-warning btn-lg">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- ===================== DESTINATIONS ===================== -->
+        <section id="destinations">
+            <div class="container d-flex justify-content-between align-items-center gap-3 my-3 flex-wrap">
+                <div class="container">
+                    <div class="row my-3">
+                        <h3 class="text-center text-success fw-bold my-3 animate">Explore Our Top Destinations</h3>
+                    </div>
+                    <div class="row g-3">
+
+                        <div class="col-12 col-md-4 animate">
+                            <div class="card h-100">
+                                <img src="https://images.unsplash.com/photo-1635595358293-03620e36be48?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    class="card-img-top fixed-img" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nairobi City Adventure</h5>
+                                    <p class="card-text">Discover the vibrant capital of Kenya, where modern city life meets
+                                        wild nature.</p>
+                                    <a href="#" class="btn btn-primary">Explore Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-4 animate">
+                            <div class="card h-100">
+                                <img src="https://plus.unsplash.com/premium_photo-1675122317265-9cdd93e6b92d?q=80&w=1247&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    class="card-img-top fixed-img" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Source of the Nile – Jinja</h5>
+                                    <p class="card-text">Visit Jinja, the adventure capital of Uganda, home to the Source of
+                                        the Nile.</p>
+                                    <a href="#" class="btn btn-primary">Explore Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-4 animate">
+                            <div class="card h-100">
+                                <img src="https://images.unsplash.com/photo-1646668072507-b2215b873c70?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    class="card-img-top fixed-img" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Zanzibar Island Escape</h5>
+                                    <p class="card-text">Relax on the beautiful beaches of Zanzibar. Explore Stone Town's
+                                        history, spice farms.</p>
+                                    <a href="#" class="btn btn-primary">Explore Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== STATS BANNER ===================== -->
+        <div class="container-fluid bg-success p-2 my-3 animate">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3 text-center">
+                    <h5 class="text-white">500+</h5>
+                    <p class="text-white">Destinations</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 text-center">
+                    <h5 class="text-white">10k+</h5>
+                    <p class="text-white">Happy Customers</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 text-center">
+                    <h5 class="text-white">200+</h5>
+                    <p class="text-white">Luxury Hotels</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 text-center">
+                    <h5 class="text-white">24/7</h5>
+                    <p class="text-white">Support</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section id="about">
+            <div class="container my-3">
+                <div class="row h-25 my-5">
+                    <div class="col-12 col-md-6">
+                        <img src="https://plus.unsplash.com/premium_photo-1718146019714-a7a0ab9e8e8d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            style="height: 300px; width: 100%; object-fit: cover;" class="rounded animate-zoom" alt="">
+                    </div>
+                    <div class="col-12 col-md-6 my-3 d-flex justify-content-center align-item-center flex-column animate-right">
+                        <h5 class="text-success fw-bold">ABOUT US</h5>
+                        <h2 class="text-dark fw-bold">Travel Beyond Limits</h2>
+                        <p>We are passionate about creating unforgettable travel experiences for our customers.</p>
+                        <p>From exotic beach destinations to cultural adventures, we have something for everyone.</p>
+                        <button type="button" class="btn btn-success animate-bottom">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TESTIMONIALS ===================== -->
+        <div class="container my-3 container-testimonials">
+            <h2 class="text-center text-success fw-bold my-3 p-2 animate">What Our Travelers Say</h2>
+            <div class="row">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6 col-lg-4 mb-3 animate">
+                    <div class="card h-100">
+                        <div class="row g-0 d-flex align-items-center p-2">
+                            <div class="col-4">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    class="img-fluid rounded-circle animate-zoom" style="height: 100px; width: 100px;" alt="...">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title text-success">Emily Johnson</h5>
+                                    <p class="card-text">'This trip was amazing! The staff was incredibly helpful and
+                                        the accommodations were top-notch.'</p>
+                                    <p class="card-text"><small class="text-muted">New York, USA</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4 mb-3 animate">
+                    <div class="card h-100">
+                        <div class="row g-0 d-flex align-items-center p-2">
+                            <div class="col-4">
+                                <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    class="img-fluid rounded-circle animate-zoom" style="height: 100px; width: 100px;" alt="...">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title text-success">James Wilson</h5>
+                                    <p class="card-text">'The experience was beyond my expectations. Will definitely be
+                                        booking again!'</p>
+                                    <p class="card-text"><small class="text-muted">London, UK</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4 mb-3 animate">
+                    <div class="card h-100">
+                        <div class="row g-0 d-flex align-items-center p-2">
+                            <div class="col-4">
+                                <img src="https://plus.unsplash.com/premium_photo-1688350808212-4e6908a03925?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    class="img-fluid rounded-circle animate-zoom" style="height: 100px; width: 100px;" alt="...">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title text-success">Sophia Davis</h5>
+                                    <p class="card-text">'The service was outstanding and the guides were knowledgeable
+                                        and friendly.'</p>
+                                    <p class="card-text"><small class="text-muted">New York, USA</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact">
+            <div class="container my-5">
+                <div class="row g-4">
+                    <h2 class="text-success fw-bold text-center animate">Get in Touch</h2>
+
+                    <!-- CONTACT INFO -->
+                    <div class="col-12 col-md-4 animate">
+                        <div class="d-flex flex-column gap-3">
+                            <span class="d-flex align-items-center gap-2 text-muted">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                Kampala, Uganda
+                            </span>
+                            <span class="d-flex align-items-center gap-2 text-muted">
+                                <i class="bi bi-envelope-fill"></i>
+                                contact@travelloop.com
+                            </span>
+                            <span class="d-flex align-items-center gap-2 text-muted">
+                                <i class="bi bi-telephone-fill"></i>
+                                +256 757793389
+                            </span>
+                            <span class="d-flex align-items-center gap-2 text-muted">
+                                <i class="bi bi-clock-fill"></i>
+                                Mon-Fri: 9am - 6pm
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- CONTACT FORM -->
+                    <div class="col-12 col-md-8 animate">
+                        <form class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <input type="text" class="form-control" placeholder="First name">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <input type="email" class="form-control" placeholder="Email">
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Message here"
+                                        style="height: 120px"></textarea>
+                                    <label>Comments</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-success w-100">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FOOTER ===================== -->
+        <div class="container-fluid py-4 footer">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-1 footer-content">
+
+                <div class="col">
+                    <div class="p-3 text-left box">
+                        <a class="navbar-brand" href="#home"><img src="./images/logo.png" class="logo" alt="logo"></a>
+                        <p>Your journey begins here. Explore the world with us and create memories that last a lifetime.</p>
+                        <span class="d-flex align-items-center gap-3 text-muted text-center justify-content-center">
+                            <i class="bi bi-facebook"></i>
+                            <i class="bi bi-twitter"></i>
+                            <i class="bi bi-instagram"></i>
+                            <i class="bi bi-linkedin"></i>
+                            <i class="bi bi-tiktok"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="p-3 text-left box">
+                        <h6 class="text-success fw-bold">Quick Links</h6>
+                        <ul class="list-unstyled quick-links">
+                            <li><a href="#home" class="text-muted text-decoration-none">Home</a></li>
+                            <li><a href="#about" class="text-muted text-decoration-none">About</a></li>
+                            <li><a href="#destinations" class="text-muted text-decoration-none">Destinations</a></li>
+                            <li><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="p-3 text-left box">
+                        <h6 class="text-success fw-bold">Top Destinations</h6>
+                        <ul class="list-unstyled footer-destinations">
+                            <li><a href="#destinations" class="text-muted text-decoration-none">Nairobi City Adventure</a></li>
+                            <li><a href="#destinations" class="text-muted text-decoration-none">Source of the Nile – Jinja</a></li>
+                            <li><a href="#destinations" class="text-muted text-decoration-none">Zanzibar Island Escape</a></li>
+                            <li><a href="#destinations" class="text-muted text-decoration-none">Serengeti Safari Experience</a></li>
+                            <li><a href="#destinations" class="text-muted text-decoration-none">Gorilla Trekking in Rwanda</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="p-3 text-left box p-4">
+                        <h6 class="text-success fw-bold">Subscribe to Our Newsletter</h6>
+                        <p>Get the latest travel news, tips, and exclusive offers delivered straight to your inbox.</p>
+                        <form class="d-flex">
+                            <input type="email" class="form-control me-2" placeholder="Enter your email">
+                            <button type="submit" class="btn btn-success"><i class="bi bi-send"></i></button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+            <hr class="my-4">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+                    <p class="mb-2 mb-md-0">
+                        &copy; 2024 Travelloops. All Rights Reserved.
+                    </p>
+                    <div>
+                        <a href="#" class="text-dark text-decoration-none me-3">Privacy</a>
+                        <a href="#" class="text-dark text-decoration-none">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
